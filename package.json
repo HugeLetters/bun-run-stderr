@@ -1,0 +1,15 @@
+{
+	"name": "bun-run-stderr",
+	"module": "index.ts",
+	"type": "module",
+	"private": true,
+	"scripts": {
+		"main": "bun run index.ts"
+	},
+	"devDependencies": {
+		"@types/bun": "latest"
+	},
+	"peerDependencies": {
+		"typescript": "^5"
+	}
+}
